@@ -10,7 +10,7 @@
 <main>
 <nav><a href="./">Privacy Policy</a><a href="terms/">Terms of Service</a></nav>
 <h1>RubiPDF Privacy Policy</h1>
-<p class="muted">Effective date: 21 November 2026</p>
+<p class="muted">Effective date: 30 November 2026</p>
 
 <p>This policy explains how RubiPDF for Android (package <code>com.rubipdf.app</code>), published by Odhuno developers ("we"), handles your information. It covers the version on Google Play and the version on the Amazon Appstore. Where they differ, this page says so.</p>
 
@@ -19,7 +19,7 @@
 <p>If a future version offers a conversion that needs an online service, the app will ask for your consent for that document before anything is sent.</p>
 
 <h2>Information we collect</h2>
-<p>We do not collect, store or sell any personal information. The app has no accounts, no sign-in and no analytics or crash reporting of its own.</p>
+<p>We do not collect, store or sell any personal information. The app has no accounts, no sign-in and no analytics or crash reporting of its own. The ad services described below, and the store you buy Premium from, handle their own data under their own policies.</p>
 
 <h2>Information stored on your device</h2>
 <p>The app keeps file names, sizes, page counts, bookmarks, favourites, processing history and your settings in a local database, so the library can work. This data does not leave your device, and it is excluded from device backups. Uninstalling the app removes it, along with documents stored in the app.</p>
@@ -28,7 +28,6 @@
 <p>The app asks for camera access only when you use the scanner. Photos are processed on your device. You can decline and import pictures instead. Devices without a camera are never asked.</p>
 
 <h2>Advertising</h2>
-<p><strong>Amazon Appstore version:</strong> shows no ads. It never starts an advertising or analytics service and does not use advertising identifiers.</p>
 <p><strong>Google Play version:</strong> shows ads through Google AdMob: banners on the Home, Library and Settings tabs, an occasional full-screen ad after a finished tool, and rewarded ads that play only when you choose to watch one to unlock a job. To show and measure ads and to prevent fraud, the Google Mobile Ads SDK may collect and share with Google:</p>
 <ul>
   <li>your device's advertising ID and other device identifiers</li>
@@ -37,6 +36,17 @@
 </ul>
 <p>This data is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can learn more at <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Data is encrypted in transit.</p>
 <p>Where the law requires it (for example in the European Economic Area, the UK, Switzerland and some US states), the app asks for your consent first. You can change your choice at any time under <strong>Settings &gt; Ad privacy choices</strong> in the app. On any Android device you can also reset or delete your advertising ID, or opt out of ad personalisation, in your device's settings.</p>
+<p><strong>Amazon Appstore version:</strong> shows ads through <a href="https://unity.com/products/unity-ads">Unity Ads</a> (Unity Technologies), in the same places as in the Google Play version. To show and measure ads and to prevent fraud, Unity Ads may collect:</p>
+<ul>
+  <li>your device's advertising ID and other device identifiers</li>
+  <li>approximate location derived from your IP address</li>
+  <li>app interactions with ads, and diagnostic information</li>
+</ul>
+<p>Before any ad service starts, the app asks whether ads may be personalised. If you say no, ads are not based on your data and a "do not sell or share" signal is sent with every ad request. You can change your choice at any time under <strong>Settings &gt; Ad privacy choices</strong>. You can also reset your advertising ID or turn off interest-based ads in your Fire device's settings. This data is handled by Unity under the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Privacy Policy</a>.</p>
+<p>In both versions, ads never appear on screens where you edit, read, scan or process a document.</p>
+
+<h2>In-app purchases (Amazon Appstore version)</h2>
+<p>RubiPDF Premium (monthly, yearly or lifetime) removes all ads and limits. It is sold through the Amazon Appstore, and Amazon handles payment, renewals and refunds under its own terms; we never see your payment details. The app receives only a receipt that shows whether Premium is active, and keeps that answer on your device so Premium works offline. With Premium, no ad service is started at all.</p>
 
 <h2>Text recognition</h2>
 <p>Text recognition uses Google ML Kit's on-device model. Images are not sent to Google for recognition. ML Kit may send anonymous diagnostic data about its own performance to Google.</p>
@@ -44,9 +54,10 @@
 <h2>Permissions</h2>
 <ul>
   <li><strong>Camera</strong>: the document scanner, only when you open it.</li>
-  <li><strong>Internet</strong>: used for ads in the Google Play version. Your documents never use the network.</li>
+  <li><strong>Storage</strong> (Android 12 and older, only on devices with no file picker, such as Fire TV): lets the app's own file list show PDFs and pictures saved by other apps, and save into Download/RubiPDF. Files are read on your device and never uploaded.</li>
+  <li><strong>Internet</strong>: used for ads, and in the Amazon Appstore version for in-app purchases. Your documents never use the network.</li>
 </ul>
-<p>Files are opened and saved through the Android file picker, so the app only gets access to the files you choose. The app has no storage, location, contacts or microphone permissions.</p>
+<p>On phones and tablets, files are opened and saved through the Android file picker, so the app only gets access to the files you choose. The app has no location, contacts or microphone permissions.</p>
 
 <h2>Sharing</h2>
 <p>A document leaves the app only when you send it somewhere yourself, for example with Android's Share feature or by saving it to a folder you pick.</p>
